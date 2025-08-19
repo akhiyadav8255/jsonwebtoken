@@ -1,0 +1,28 @@
+{
+  "name": "todoprojectjsonwebtoken",
+  "version": "1.0.0",
+  "description": "use of jsonwebtoken",
+  "keywords": [
+    "jsonwebtoken",
+    "git",
+    "github"
+  ],
+  "homepage": "https://github.com/akhiyadav8255/jsonwebtoken#readme",
+  "bugs": {
+    "url": "https://github.com/akhiyadav8255/jsonwebtoken/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/akhiyadav8255/jsonwebtoken.git"
+  },
+  "license": "ISC",
+  "author": "Akshaya",
+  "type": "module",
+  "main": "jwt.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2"
+  }
+}
